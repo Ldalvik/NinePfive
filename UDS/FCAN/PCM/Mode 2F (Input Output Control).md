@@ -5,7 +5,7 @@
 | 2F/0110 | accepted diagnostic storage with readback only | — | PCM |
 | 2F/0111 | verified monitor-state effect | — | PCM |
 | 2F/0112 | accepted diagnostic storage with readback only | — | PCM |
-| 2F/0113 | accepted diagnostic storage with readback only | — | PCM |
+| 2F/0113 | Alternator Charging Mode Override | — | PCM |
 | 2F/0114 | APP Sensor | APP | PCM |
 | 2F/0116 | verified monitor-state effect | — | PCM |
 | 2F/0119 | accepted diagnostic storage with readback only | — | PCM |

@@ -1,6 +1,6 @@
 | mode/header | Full name | shortname | Layer |
 | --- | --- | --- | --- |
-| 31/40C0 | Sensor Calibration (not in X740; unconfirmed) | canabs_allsensor.$CODE | CANABS |
+| 31/40C0 | Sensor Calibration (unconfirmed) | canabs_allsensor.$CODE | CANABS |
 | 31/40C1 | Sensor Calibration (unconfirmed) | canabs_allsensor.$CODE | CANABS |
 | 31/40C2 | Diagnostic workflow selection (0/3) (unconfirmed) | RID_40C2 | CANABS |
 | 31/40C4 | SENSOR TESTING; Left Front Solenoid; Right Front Solenoid; Left Rear Solenoid; Right Rear Solenoid (unconfirmed) | canabs_sol_vsa.$CODE; CANABS_SOL_VSA.LFSolenoid; CANABS_SOL_VSA.RFSolenoid; CANABS_SOL_VSA.LRSolenoid; CANABS_SOL_VSA.RRSolenoid | CANABS |
@@ -12,8 +12,8 @@
 | 31/40CA | Diagnostic mask activation/status (unconfirmed) | RID_40CA | CANABS |
 | 31/40CB | Diagnostic mode B1/B2 selection (unconfirmed) | RID_40CB | CANABS |
 | 31/40CC | Deflation Warning System (unconfirmed) | canabs_dws.$CODE | CANABS |
-| 31/40CF | Brake Pad Maintenance Mode (not in X740; unconfirmed) | CANABS_BRAKEPAD.TestMode | CANABS |
-| 31/40D0 | Brake Pad Maintenance Mode (not in X740; unconfirmed) | CANABS_BRAKEPAD.TestMode | CANABS |
+| 31/40CF | Brake Pad Maintenance Mode (unconfirmed) | CANABS_BRAKEPAD.TestMode | CANABS |
+| 31/40D0 | Brake Pad Maintenance Mode (unconfirmed) | CANABS_BRAKEPAD.TestMode | CANABS |
 | 31/6F18 | Diagnostic workflow 18/status (unconfirmed) | RID_6F18 | CANABS |
 | 31/F001 | Acknowledgement only (unconfirmed) | RID_F001 | CANABS |
 | 31/F002 | Deferred diagnostic callback job control (unconfirmed) | RID_F002 | CANABS |
@@ -21,7 +21,7 @@
 | 31/F004 | Read indexed diagnostic object (24-bit) (unconfirmed) | RID_F004 | CANABS |
 | 31/F005 | Masked diagnostic object update (24-bit) (unconfirmed) | RID_F005 | CANABS |
 | 31/F006 | Diagnostic object bit-22 toggle (unconfirmed) | RID_F006 | CANABS |
-| 31/F007 | Callback selection (empty directory) (unavailable in X740; unconfirmed) | RID_F007 | CANABS |
+| 31/F007 | Callback selection (empty directory) (unconfirmed) | RID_F007 | CANABS |
 | 31/F008 | Read/clear diagnostic flag groups (unconfirmed) | RID_F008 | CANABS |
 | 31/F009 | CAN class-0 receive inversion toggle (unconfirmed) | RID_F009 | CANABS |
 | 31/F00D | Initialize diagnostic check flags (unconfirmed) | RID_F00D | CANABS |
