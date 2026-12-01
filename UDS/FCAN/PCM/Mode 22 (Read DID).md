@@ -14,10 +14,10 @@
 | 22/2332 | Non Creep Control Status; Transmission Warming-Up Status; Fuel Cut Decel; Pulley Ratio Rate; Vehicle-Speed Rate; Start Clutch Slip Ratio; Inclination Sensor Output Voltage; Target Revolution Speed Following Status; Torque Converter Turbine Speed; ABS Wheel Speed (rpm); Secondary Shaft Speed 1 (rpm); Secondary Shaft Speed 2 (rpm); Driven Pulley Pressure; Driven Pulley Pressure Sensor(V); Pulley Ratio; Shift Status; Inclination Sensor Output Degree; Direction of Drive Pulley Rotation; Direction of Turbine Rotation; Direction of Secondary-shaft Rotation; ABS Wheel Speed; ABS Wheel Speed(FL); ABS Wheel Speed(FR); ABS Wheel Speed (RL); ABS Wheel Speed (RR); Secondary Shaft Speed; Secondary Shaft Speed (2) | CLPMOD; CVTWUPST; DECFC; DRATIO; DTV; ESCP; ETR; LONACAD; NETGST; NT; NVABS; NVEL1; NVEL2; PDN; PDNAD; RATIO; SFTMAPST; SLOPE; STNDRDBF; STNTDBF; STVELDBF; VLVABS; VLVABSFL; VLVABSFR; VLVABSRL; VLVABSRR; VLVEL1; VLVEL2 | CANCVT |
 | 22/2333 | The zone no. of slip state; Temperature state for no-Idling; status of rough road; IDLE STOP INHIBIT(COMPSTOP); The number of protection control execution to "HMMF" high temperature.; The cumulative number of the slips at the time of low temperature; The cumulative number of the slips at the time of normal temperature; The cumulative number of the slips at the time of accidental state; The cumulative number of the slips at the time of abnormal state; The cumulative number of the slips at the time of irregular state; The internal oil filling state of an electric oil pump. (For factories); The completion of the inside oil filling control of an electric oil pump.; IDLE STOP INHIBIT(FCMGSTBC); IDLE STOP INHIBIT(IDLSTPOK); Condition of no-idoling on inclination; IDLE STOP INHIBIT(ISGOTM); IDLE STOP INHIBIT(ISINH); IDLE STOP INHIBIT(ISREQ); IDLE STOP INHIBIT(ISTRGTM); status of low mu road; Air status of Solenoid Accumulator; IDLE STOP INHIBIT(PMSTRCYL); Operation-condition on electronic-oil-pump; IDLE STOP INHIBIT(STOPJDEN); IDLE STOP INHIBIT(VPLSINIS); IDLE STOP INHIBIT(VSACASEN) | AISTMLMTZONE; AISVCOND; BADRDDIS; COMPSTOP; CTCVTF_H; CTISSLPLMT1; CTISSLPLMT2; CTISSLPLMT3; CTISSLPLMT4; CTISSLPLMT5; EOPFULL; EOPFULLFIN; FCMGSTBC; IDLSTPOK; ISGOSLOPE; ISGOTM; ISINH; ISREQ; ISTRGTM; LURDIS; PAIRINH; PMSTRCYL; PREOPDR; STOPJDEN; STOPJDGIS; VPLSINIS; VSACASEN | CANCVT |
 | 22/2340 | Status of Driving Inclination Sensor Learn; Cooling Control; Distance Traveled Since Battery Connected; Learn Condition; Fccomat; Start Clutch Status; Start Clutch Feedback Learn; Feedback Learn Error Code; State Of Feedback Learn; Start Clutch Status Diagnosis condition; Characteristic Status of Start Clutch; Sftcomat; Sft Error Code; Status of Initial Inclination Sensor Learn; Error code of Inclination Sensor Learn; Progress Status of Inclination Sensor Learn | CALSLPS0; CLGJD; DISTCRDVB; FBOK; FCCOMAT; JUDLVL; LOILH; LOILR; PBFBSS; PCLNERMD; PCLNERR; PCLNMODE; SCDGCND; SCFRRATIO; SFTCOMAT; SFTERR; SLOPE0; SLPLERR; SLPLMOD | CANCVT |
-| 22/2341 | CVT diagnostic data (purpose unknown) | — | PCM |
+| 22/2341 | CVT Diagnostic Identification | CVTDIAGID | CUSTOM |
 | 22/2342 | Selected/latched Freeze DTC identifier (FRZDTC high/middle/low) | FRZDTC(H); FRZDTC(M); FRZDTC(L) | PCM |
 | 22/23E0 | Slip Ratio of Torq or Startclutch | ETSENAN | CANFI |
-| 22/23E1 | CVT state readback (purpose unknown) | — | PCM |
+| 22/23E1 | CVT Start-Clutch Feedback Learn and Engagement Monitor | CVTSCFBMON | CUSTOM |
 | 22/23E2 | Engine Coolant Temperature; CVTF Temperature; Intake Air Temperature | TW; TATF; TA | PCM |
 | 22/23E3 | Engine Coolant Temperature; CVTF Temperature | TW; TATF | PCM |
 | 22/23E4 | A/T P Switch; A/T R Switch; A/T N Switch; A/T D Switch; A/T S Switch; A/T L Switch; Forward Switch; Reverse Switch(ATPRVS); Sport Mode Switch; SS Mode Switch; Upshift Switch; Downshift Switch; Upshift Switch (ST); Downshift Switch (ST) | ATPP; ATPR; ATPN; ATPD; ATPS; ATPL; ATPFWD; ATPRVS; SPOSW; SMODE; SUP; SDN; SUPP; SDNP | PCM |
@@ -26,7 +26,7 @@
 | 22/2514 | Oil Dilution Estimate Integrated Value Clear | oildilvalclr.$CODE | DIESEL |
 | 22/2580 | DPF Regeneration; DPF related parameter state | dpf_regeneration_259.$CODE | DIESEL |
 | 22/2600 | ECU identity / diagnostic identification | ECUID1; ECUID2; ECUID3; ECUID4; ECUID5; OBDSID | CANFI |
-| 22/2601 | Diagnostic data (purpose unknown) | — | PCM |
+| 22/2601 | Version? (always 01 00 00) | — | PCM |
 | 22/260F | DEVEDATA | DEVEDATA | CANFI |
 | 22/2610 | TP Sensor; A/C Clutch; Alternator; A/C Switch; MAF Sensor; Baro Sensor; ECT Sensor 1; ECT Sensor 2; Rocker Arm Oil Pressure Sensor; IAT Sensor (1); IAC Command; Spark Advance; Spark Advance (Hi Res); Spark Advance Exhaust Side; Immobilizer; EGR Valve Lift; EGR L Command; EGR Valve Position Sensor (EGR Vls); MAP Sensor; Engine Speed; MAP Sensor (Hi Res); REL TP Sensor; IAT Sensor (2); F Injector; Battery; Battery (Hi Res); Memory Back-Up Voltage; Vehicle Speed; Vehicle Speed(PCM) | ABSTH; ACC; ACGF; ACS; AFM; BARO; CLV; ECT; ECT2A; EOPSPHY; GAIR; IAT; ICMD; ICMD_QIDL; IG; IGENAN; IGSP; IMBLIZ; LACT; LCMD; LIFT; MAP; NE; PA; PB; PBAENAN; RELTH; SIAT; TA; TAA; TOUT; TW; TW2; VB; VBENAN; VEOPS; VKAM; VSP; WARN; MIL | CANFI; FC-MG |
 | 22/2611 | Fuel Alcohol Content Learned Condition; Alcohol Percentage at Learned; AF Lambda Cmd; AF B1 Lambda Cmd; AF FB Cmd B1; AF B2 Lambda Cmd; AF FB Cmd B2; AF FB Cmd; Alcohol Fuel Percentage; Engine Cold Start Condition; Subfuel Pump Relay Command; Subfuel Solenoid System Condition; Subfuel Solenoid Operation; Abnormal Fuel Information; FSS B1; FSS B2; HO2S (AF) S1 Heater; HO2S (AF) B1 S1 Heater; HO2S (AF) B2 S1 Heater; HO2S S2 Heater Current; HO2S(B1) S2 Heater Current; HO2S B2 S2 Heater Current; Fuel Alcohol Content Learned Value; AF FB (ST Fuel Trim); ST Fuel Trim B1; ST Fuel Trim B2; AF FB AVE (LT Fuel Trim); AF FB AVE(LT Fuel Trim) B1; AF FB AVE(LT Fuel Trim) B2; AF Lambda; AF B1 Lambda; AF B2 Lambda; Air Fuel Ratio; Engine Oil Dilution Influence; Engine Oil Dilution Influenced Rate; HO2S S2 Heater; HO2S B1 S2 Heater; HO2S B2 S2 Heater; HO2S S2; HO2S B1 S2; HO2S B2 S2; AF Sensor; AF Sensor B1; AF Sensor B2 | ACLEND; ACLRDY; AFP; CMDEQRAT; CMDEQRAT-B1; CMDEQRAT-B1/KCMD; CMDEQRAT-B2; CMDEQRAT-B2/KCMD; CMDEQRAT/KCMD; ETACONPHY; FFVCSC; FFVFLR; FFVFUELSOK; FFVRFUEL; FFVSTDTY; FLABNORM; FSS; FSS-B1; FSS-B2; HTCNT; HTCNT-B1; HTCNT-B2; IMA; ISO2HT; ISO2HT-B1; ISO2HT-B2; KFKIND; KLAF; KLAF-B1; KLAF-B2; KLAFAVE; KLAFAVE-B1; KLAFAVE-B2; KREFBSON; LAMBDA; LAMBDA-B1; LAMBDA-B2; LAMBDA_AFR; OCTM; RGCTMREM; SHTCNT; SHTCNT-B1; SHTCNT-B2; SVO2; SVO2-B1; SVO2-B2; XILAF; XILAF-B1; XILAF-B2 | CANFI |
@@ -110,8 +110,8 @@
 | 22/26F2 | ACCELGRD3; ACCELMSG3; BRKGRD3 | ACCELGRD3; ACCELMSG3; BRKGRD3; BRKMSG3; CTYMLG3; CTYSAVGAS3; DCAVEVSP3; DCOVRALGRD3; DCRUNTM3; HMLG3; HSAVGAS3; IDLGRD3; IDLMSG3; IDLSTPTM3; IDLTM3; IDLUGAS3 | CANFI |
 | 22/26F3 | ACCELGRD4; ACCELMSG4; BRKGRD4 | ACCELGRD4; ACCELMSG4; BRKGRD4; BRKMSG4; CTYMLG4; CTYSAVGAS4; DCAVEVSP4; DCOVRALGRD4; DCRUNTM4; HMLG4; HSAVGAS4; IDLGRD4; IDLMSG4; IDLSTPTM4; IDLTM4; IDLUGAS4 | CANFI |
 | 22/26F4 | ACCELGRD5; ACCELMSG5; BRKGRD5 | ACCELGRD5; ACCELMSG5; BRKGRD5; BRKMSG5; CTYMLG5; CTYSAVGAS5; DCAVEVSP5; DCOVRALGRD5; DCRUNTM5; HMLG5; HSAVGAS5; IDLGRD5; IDLMSG5; IDLSTPTM5; IDLTM5; IDLUGAS5 | CANFI |
-| 22/3000 | Diagnostic data (purpose unknown) | — | PCM |
-| 22/3001 | Diagnostic data (purpose unknown) | — | PCM |
+| 22/3000 | EVPS identification | — | PCM |
+| 22/3001 | EVPS version | — | PCM |
 | 22/3004 | IDLE CONDITION STATUS; ACCELERATION PEDAL STROKE; BARO SENSOR; NUMBER OF DEACTIVATED ENGINE CYLINDER; BRAKE PEDAL POSITION SWITCH; ENGINE SPEED; BRAKE BOOSTER PRESSURE SENSOR (A); BRAKE BOOSTER PRESSURE SENSOR (A) VOLTAGE; BRAKE BOOSTER PRESSURE SENSOR (B); BRAKE BOOSTER PRESSURE SENSOR (B) VOLTAGE; THROTTLE OPENING ANGLE; ACCELERATION PEDAL POSITION SWITCH; IDLE STOP COMMAND STATUS; IDLE STOP CONDITION APPROVAL FLAG; ALL CYLINDER STOP CONDITION APPROVAL FLAG; MAP SENSOR; MASTER CYLINDER PRESSUE; BARO SENSOR VOLTAGE; MAP SENSOR VOLTAGE; ELECTRIC VACUUM PUMP RELAY VOLTAGE; ELECTRIC VACUUM PUMP RELAY COMMAND; ELECTRIC VACUUM PUMP RELAY; VEHICLE SPEED; WARNING LAMP REQUEST STATUS | APOPEN; BAPSP; BARO; BCSTP; BKSW; BNE; BPMPA; BPMPAAD; BPMPB; BPMPBAD; BTH; IOBITS_VBM_APOPEN; IOBITS_VBM_BKSW; IOBITS_VBM_ENGRDY; IOBITS_VBM_MPCSOK; IOBITS_VBM_MPISOK; MAP; MSCYLPRS; PA; PB; VB; VMPMRLDAD; VPMP; VPMPR; VSP; WLVPM; BATTERY | CANEVPS |
 | 22/3008 | IDLE CONDITION STATUS; ACCELERATION PEDAL STROKE; BARO SENSOR; NUMBER OF DEACTIVATED ENGINE CYLINDER; BRAKE PEDAL POSITION SWITCH; ENGINE SPEED; BRAKE BOOSTER PRESSURE SENSOR (A); BRAKE BOOSTER PRESSURE SENSOR (A) VOLTAGE; BRAKE BOOSTER PRESSURE SENSOR (B); BRAKE BOOSTER PRESSURE SENSOR (B) VOLTAGE; THROTTLE OPENING ANGLE; ACCELERATION PEDAL POSITION SWITCH; IDLE STOP COMMAND STATUS; IDLE STOP CONDITION APPROVAL FLAG; ALL CYLINDER STOP CONDITION APPROVAL FLAG; MAP SENSOR; MASTER CYLINDER PRESSUE; BARO SENSOR VOLTAGE; MAP SENSOR VOLTAGE; ELECTRIC VACUUM PUMP RELAY VOLTAGE; ELECTRIC VACUUM PUMP RELAY COMMAND; ELECTRIC VACUUM PUMP RELAY; VEHICLE SPEED; WARNING LAMP REQUEST STATUS | APOPEN; BAPSP; BARO; BCSTP; BKSW; BNE; BPMPA; BPMPAAD; BPMPB; BPMPBAD; BTH; IOBITS_VBM_APOPEN; IOBITS_VBM_BKSW; IOBITS_VBM_ENGRDY; IOBITS_VBM_MPCSOK; IOBITS_VBM_MPISOK; MAP; MSCYLPRS; PA; PB; VB; VMPMRLDAD; VPMP; VPMPR; VSP; WLVPM; BATTERY | CANEVPS |
 | 22/300C | Captured snapshot DTC | DID_300C | PCM |
@@ -141,18 +141,18 @@
 | 22/E600 | Battery Voltage | VB | PCM |
 | 22/E601 | Reprogramming cool-time query | can_readRW_cool_time | PCM |
 | 22/E602 | Engine Speed; Engine Idle Stop Mode Control | NE; ISSTAT | CANFI |
-| 22/E800 | Stored parameter readback | DID_E800 | PCM |
+| 22/E800 | Data readback (e.g. HT2FLU5000)  | DID_E800 | PCM |
 | 22/E801 | FI_WRITE_PCS_DUTY parameter readback | FI_WRITE_PCS_DUTY | PCM |
 | 22/E802 | ECM Replace - Read | REOL | CANFI |
 | 22/E806 | ECM/PCM REPLACE; IQA DATA STATUS; OBTAIN DATA; WRITE DATA; WRITE IQA DATA | CAN_ECM_REPLACE.ReadData; DIE_ECM_REPLACE.ReadData; DIE_IQA_ADJUSTMENT.IQA_Status; DIE_IQA_ADJUSTMENT.IQA_Write; DIE_IQA_ADJUSTMENT.WrCylinder1; can_ecm_replace.$CODE; die_iqa_adjustment.$CODE | DIESEL |
 | 22/E807 | ECM/PCM REPLACE; IQA DATA STATUS; OBTAIN DATA; WRITE DATA; WRITE IQA DATA | DIE_IQA_ADJUSTMENT.WrCylinder1; can_ecm_replace.$CODE; die_iqa_adjustment.$CODE | DIESEL |
 | 22/E808 | ECM/PCM REPLACE; IQA DATA STATUS; OBTAIN DATA; WRITE DATA; WRITE IQA DATA | DIE_IQA_ADJUSTMENT.WrCylinder1; can_ecm_replace.$CODE; die_iqa_adjustment.$CODE | DIESEL |
 | 22/E809 | ECM/PCM REPLACE; IQA DATA STATUS; OBTAIN DATA; WRITE DATA; WRITE IQA DATA | DIE_IQA_ADJUSTMENT.WrCylinder1; can_ecm_replace.$CODE; die_iqa_adjustment.$CODE | DIESEL |
-| 22/E80E | Diagnostic buffer readback (purpose unknown) | DID_E80E; uds_write_E80E_payload | PCM |
+| 22/E80E | Data readback | DID_E80E | PCM |
 | 22/E813 | ECM Replace - Read | REOL2 | CANFI |
 | 22/E814 | AFCL data | AFCL | CANFI |
 | 22/E816 | Fuel-coach data | FCOACH | CANFI |
-| 22/E81E | Cyclic uploaded-word-pair readback | DID_E81E | PCM |
+| 22/E81E | — | — | PCM |
 | 22/E81F | IDLE STOP STARTER COUNTER; Idle Stop Starter Counter | TOTSTCNT; ISINFSRCNT | CANDIE; CANFI |
 | 22/E820 | DPF Regeneration; DPF related parameter state; ECM/PCM REPLACE; OBTAIN DATA | can_ecm_replace.$CODE; dpf_regeneration_259.$CODE | DIESEL |
 | 22/E821 | DPF Regeneration; DPF related parameter state; ECM/PCM REPLACE; OBTAIN DATA | can_ecm_replace.$CODE; dpf_regeneration_259.$CODE | DIESEL |
@@ -162,8 +162,8 @@
 | 22/F100 | Number of erasing process; Number of rewrite events | NERAS; NREWR | CANFI |
 | 22/F110 | Part number | PARTNO; UNIT_PARTSNUM | CANFI; CAN_METER; EVBAT; EVMOT; MGECU |
 | 22/F112 | Serial number day; Serial number; Serial number year code | UNIT_SERIAL_DAY; UNIT_SERIAL_NO; UNIT_SERIAL_YEAR | CAN_METER |
-| 22/F113 | Stored metadata word readback | DID_F113 | PCM |
-| 22/F114 | Stored metadata block readback | DID_F114 | PCM |
+| 22/F113 | Software Build ID | DID_F113 | PCM |
+| 22/F114 | Software Build Descriptor (S2DB[22/F114]_r2.dbo,) | DID_F114 | PCM |
 | 22/F181 | Program/calibration part-number string | — | PCM |
 | 22/F190 | Vehicle identifier / VIN | VIN | CANFI |
 | 22/F806 | Calibration Verification Number | CVN | PCM |
