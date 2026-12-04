@@ -2,14 +2,17 @@
 | --- | --- | --- | --- |
 | 2F/0101 | Rotary Air Control Valve Close | FI_RACV_CLOSE | PCM |
 | 2F/0102 | ALL INJECTORS STOP | FI_AINJDACT | PCM |
-| 2F/0110 | EGR Target Override | — | CUSTOM |
-| 2F/0111 | VTEC Solenoid Override | — | CUSTOM |
-| 2F/0112 | Cooling Fan Mode Override | — | CUSTOM |
-| 2F/0113 | Alternator Charging Mode Override | — | CUSTOM |
+| 2F/0110 | EGR Target Override | UNKNOWN | CUSTOM |
+| 2F/0111 | VTEC Solenoid Override | UNKNOWN | CUSTOM |
+| 2F/0112 | Cooling Fan Mode Override | UNKNOWN | CUSTOM |
+| 2F/0113 | Alternator Charging Mode Override | UNKNOWN | CUSTOM |
 | 2F/0114 | APP Sensor | APP | PCM |
-| 2F/0116 | VTEC Diagnostic Monitor Override | — | CUSTOM |
-| 2F/0119 | LIN Alternator Charging Voltage Override | — | CUSTOM |
-| 2F/011A | Hybrid/DC-DC Charging Voltage Override? | — | CUSTOM |
+| 2F/0116 | VTEC Diagnostic Monitor Override | UNKNOWN | CUSTOM |
+| 2F/0119 | LIN Alternator Charging Voltage Override | UNKNOWN | CUSTOM |
+| 2F/011A | Hybrid/DC-DC Charging Voltage Override? | UNKNOWN | CUSTOM |
+| 2F/011B | UNKNOWN | UNKNOWN | CUSTOM |
+| 2F/011C | UNKNOWN | UNKNOWN | CUSTOM |
+| 2F/011E | UNKNOWN | UNKNOWN | CUSTOM |
 | 2F/0132 | EGR TEST | FI_EGR | PCM |
 | 2F/0137 | Purge Control Solenoid Test | FI_PCS | PCM |
 | 2F/0138 | VTEC TEST; VTEC Test | FI_VTEC | PCM |
@@ -36,21 +39,21 @@
 | 2F/0154 | INTAKE VALVE SIDE ROCKER ARM SOL ON/OFF; EXHAUST VALVE SIDE ROCKER ARM SOL ON/OFF Test | FI_INEXVTSOL | PCM |
 | 2F/0155 | VCM2 6 Cylinder Activation Test; VCM2 4 Cylinder Activation Test; VCM2 3 Cylinder Activation Test | FI_VCM2 | PCM |
 | 2F/0156 | ROCKER ARM OIL CONTROL SOL C ON/OFF Test; ROCKER ARM OIL CONTROL SOL B ON/OFF Test; ROCKER ARM OIL CONTROL SOL A ON/OFF Test | FI_VCM2SOL | PCM |
-| 2F/0157 | VTEC TEST | — | PCM |
-| 2F/0158 | Rocker arm oil control solenoid B; Rocker arm oil control solenoid A | — | PCM |
-| 2F/0159 | Cylinder AF Test | — | PCM |
+| 2F/0157 | VTEC TEST | UNKNOWN | PCM |
+| 2F/0158 | Rocker arm oil control solenoid B; Rocker arm oil control solenoid A | UNKNOWN | PCM |
+| 2F/0159 | Cylinder AF Test | UNKNOWN | PCM |
 | 2F/015A | VPS VTEC SOLENOID ACTIVATION | FI_VTEC_BSOL | PCM |
 | 2F/015B | VTEC+VCM CD VEB Test | FI_CDCSVB | PCM |
 | 2F/015C | VPS VTEC SOLENOID ACTIVATION | FI_CSSVB | PCM |
 | 2F/015D | 2nd (CNG) ECU RELAY FORCED DRIVE | FI_CNGRLYB | PCM |
-| 2F/015E | Evap Leak Detection Valve Test; Evap Leak Detection Pump Test; Fuel Vapor Containment Valve Test; Fuel Leak Detection Valve Test | — | PCM |
-| 2F/015F | ELECTRIC WATER PUMP TEST | — | PCM |
-| 2F/0161 | Ultracapacitor/EDLC Contactor Override | — | CUSTOM |
-| 2F/0162 | TMU Electric Oil Pump Test | — | PCM |
-| 2F/0163 | BATTERY COOLING FAN TEST | — | PCM |
-| 2F/0164 | Electric Waste Gate Test | — | PCM |
-| 2F/0165 | EX-VTC TEST | — | PCM |
-| 2F/0166 | Variable capacity EOP solenoid test | — | PCM |
+| 2F/015E | Evap Leak Detection Valve Test; Evap Leak Detection Pump Test; Fuel Vapor Containment Valve Test; Fuel Leak Detection Valve Test | UNKNOWN | PCM |
+| 2F/015F | ELECTRIC WATER PUMP TEST | UNKNOWN | PCM |
+| 2F/0161 | Ultracapacitor/EDLC Contactor Override | UNKNOWN | CUSTOM |
+| 2F/0162 | TMU Electric Oil Pump Test | UNKNOWN | PCM |
+| 2F/0163 | BATTERY COOLING FAN TEST | UNKNOWN | PCM |
+| 2F/0164 | Electric Waste Gate Test | UNKNOWN | PCM |
+| 2F/0165 | EX-VTC TEST | UNKNOWN | PCM |
+| 2F/0166 | Variable capacity EOP solenoid test | UNKNOWN | PCM |
 | 2F/10B0 | EGR Test | egr_test_259.$CODE | DIESEL |
 | 2F/10B1 | IMRC Test | imrc_test_259.$CODE | DIESEL |
 | 2F/10B2 | Fuel Rail Pressure Test | frp_test_259.$CODE | DIESEL |
@@ -85,7 +88,7 @@
 | 2F/112F | Shift solenoid Valve A; Shift solenoid valve A | CVT_SOL_A_TRQ_CONV | PCM |
 | 2F/1130 | Shift solenoid Valve B; Shift solenoid valve B | CVT_SOL_B_TRQ_CONV | PCM |
 | 2F/1131 | Shift solenoid Valve O/P; Oil pump shift solenoid valve | CVT_SOL_OP_TRQ_CONV | PCM |
-| 2F/1132 | — | — | PCM |
+| 2F/1132 | UNKNOWN | UNKNOWN | PCM |
 | 2F/1133 | CVT LINEAR SOL DN | CVT_LINEAR_SOL_DN | PCM |
 | 2F/1134 | CVT LINEAR SOL DR | CVT_LINEAR_SOL_DR | PCM |
 | 2F/1135 | CVT LINEAR SOL CPC | CVT_LINEAR_SOL_CPC | PCM |

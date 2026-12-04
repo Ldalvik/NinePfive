@@ -7,7 +7,7 @@
 | A1/08 | Neutral Memorization Procedure | `FW_HABS_ENTS.ABBR_01_01` | HONDA | `A1 04 08 53` |
 | A1/03 | VSA Sensor Neutral Position Memorization | `FW_HABS_ENTS.ABSASCA_01_01 -&gt;sub_11ECA` | HONDA | `A1 04 03 58` |
 | A1/01 | VSA Sensor Neutral Position Memorization | `FW_HABS_ENTS.ABSASCA_01_01 -&gt;sub_11F18` | HONDA | `A1 04 01 5A` |
-| A1/03 | — | `ABSCLR.sub_175B0 -&gt; sub_17BE5 / COMMS.ClearCMData` | HONDA | `A1 04 03 58` |
+| A1/03 | UNKNOWN | `ABSCLR.sub_175B0 -&gt; sub_17BE5 / COMMS.ClearCMData` | HONDA | `A1 04 03 58` |
 | A1/01 | ClearDtcs | `ABSCLR.ClearDtcs` | HONDA | `A1 04 01 5A` |
 | A1/04 | ModeClear | `ABSCLR.ModeClear` | HONDA | `A1 04 04 57` |
 

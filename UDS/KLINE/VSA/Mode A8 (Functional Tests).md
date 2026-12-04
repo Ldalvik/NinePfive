@@ -25,7 +25,7 @@
 | A8/0801 | ESS Activation | `FW_HABS_ENTS.ABFU_64_21 -&gt;130C1` | HONDA | `A8 05 08 01 4A` |
 | A8/09AA | Modulator Bleed | `FW_HABS_ENTS.ABFU_64_19 / LF_BLD_MOD` | HONDA | `A8 05 09 AA A0` |
 | A8/06AA | Modulator Bleed | `FW_HABS_ENTS.ABFU_64_19 / RF_BLD_MOD` | HONDA | `A8 05 06 AA A3` |
-| A8/FF55 | — | — | HONDA | `A8 05 FF 55 FF` |
+| A8/FF55 | UNKNOWN | UNKNOWN | HONDA | `A8 05 FF 55 FF` |
 
 | Field | Parsing |
 | --- | --- |

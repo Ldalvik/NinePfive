@@ -1,15 +1,15 @@
 | mode/header | Full name | shortname | Layer |
 | --- | --- | --- | --- |
-| 31/017000 | Function Test | — | METER |
-| 31/017020 | Unit Replacement Reset | — | METER |
-| 31/017021 | Main Maintenance | — | METER |
-| 31/017022 | Item1 | — | METER |
+| 31/017000 | Function Test | UNKNOWN | METER |
+| 31/017020 | Unit Replacement Reset | UNKNOWN | METER |
+| 31/017021 | Main Maintenance | UNKNOWN | METER |
+| 31/017022 | Item1 | UNKNOWN | METER |
 | 31/7023 | Item2 | METERADJUST.Reset_Hev; METERADJUST.UnitReplacement_HEV | METER |
 | 31/7024 | Item3 | METERADJUST.Reset_Hev; METERADJUST.UnitReplacement_HEV | METER |
 | 31/7025 | Item4 | METERADJUST.Reset_Hev; METERADJUST.UnitReplacement_HEV | METER |
 | 31/7026 | Item5 | METERADJUST.Reset_Hev; METERADJUST.UnitReplacement_HEV | METER |
 | 31/7027 | Item6 | METERADJUST.Reset_Hev; METERADJUST.UnitReplacement_HEV | METER |
-| 31/017028 | Item7 | — | METER |
+| 31/017028 | Item7 | UNKNOWN | METER |
 | 31/702A | Item9 | METERADJUST.Reset_Hev; METERADJUST.UnitReplacement_HEV | METER |
 | 31/7030 | Maintenance Minder | EU_SMART_MAINT.Stop460_64 | METER |
 | 31/7031 | Service Reminder | eu_smart_maint.$CODE | METER |
@@ -30,4 +30,4 @@
 | 31/704A | ITEM A | EU_SMART_MAINT.Unit_Replace; METERADJUST.Reset_Hev; METERADJUST.UnitReplacement_HEV | METER |
 | 31/704B | ITEM B | EU_SMART_MAINT.Unit_Replace; METERADJUST.Reset_Hev; METERADJUST.UnitReplacement_HEV | METER |
 | 31/7050 | CVT Fluid Replacement; Maintenance Minder; Service Reminder; Unit Replacement Reset | METERADJUST.Reset_Hev; METERADJUST.UnitReplacement_HEV | METER |
-| 31/01D001 | Customize Reset | — | METER |
+| 31/01D001 | Customize Reset | UNKNOWN | METER |

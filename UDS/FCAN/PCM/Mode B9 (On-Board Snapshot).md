@@ -1,7 +1,7 @@
 | mode/header | Request payload (hex) | Full name | shortname | Layer |
 | --- | --- | --- | --- | --- |
-| B9/00 | `B9 00` | Negative-only selector | — | PCM |
-| B9/01 | `B9 01 02` | Selector without a positive-response path | — | PCM |
+| B9/00 | `B9 00` | Negative-only selector | UNKNOWN | PCM |
+| B9/01 | `B9 01 02` | Selector without a positive-response path | UNKNOWN | PCM |
 | B9/02 | `B9 02 02` | Read transmission snapshot structure | OB_SNAPSHOT_STRUCTURE | PCM |
 | B9/03 | `B9 03 02 <bank>` | Read transmission snapshot bank header | OB_SNAPSHOT_BANK | PCM |
 | B9/04 | `B9 04 02 <bank> 00` | Read transmission snapshot block information | OB_SNAPSHOT_BLOCK | PCM |

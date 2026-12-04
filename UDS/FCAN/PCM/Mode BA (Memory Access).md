@@ -1,11 +1,11 @@
 | mode/header | Request payload (hex) | Full name | shortname | Layer |
 | --- | --- | --- | --- | --- |
-| BA/11 | `BA 11 00 00 <addr_hi> <addr_lo>` | Read external serial EEPROM word | — | PCM |
-| BA/15 | `BA 15 00 00 <addr_hi> <addr_lo> <word_lo> <word_hi>` | Write external serial EEPROM word | — | PCM |
-| BA/90 | `BA 90 00 00 <id_hi> <id_lo>` | Read persistent record set | — | PCM |
-| BA/91 | `BA 91 00 <len> <id_hi> <id_lo> <words_BE16...> <trailer>` | Write persistent record set | — | PCM |
-| BA/F4 | `BA F4 00 00 <start_BE32> <last_word_BE32> <marker_addr_BE32>` | Validate execution descriptor | — | PCM |
-| BA/F5 | `BA F5 00 00 <entry_BE32> <marker_addr_BE32> <marker[0]> <marker[1]> <marker[2]> <marker[3]>` | Validate/execute RAM image | — | PCM |
+| BA/11 | `BA 11 00 00 <addr_hi> <addr_lo>` | Read external serial EEPROM word | UNKNOWN | PCM |
+| BA/15 | `BA 15 00 00 <addr_hi> <addr_lo> <word_lo> <word_hi>` | Write external serial EEPROM word | UNKNOWN | PCM |
+| BA/90 | `BA 90 00 00 <id_hi> <id_lo>` | Read persistent record set | UNKNOWN | PCM |
+| BA/91 | `BA 91 00 <len> <id_hi> <id_lo> <words_BE16...> <trailer>` | Write persistent record set | UNKNOWN | PCM |
+| BA/F4 | `BA F4 00 00 <start_BE32> <last_word_BE32> <marker_addr_BE32>` | Validate execution descriptor | UNKNOWN | PCM |
+| BA/F5 | `BA F5 00 00 <entry_BE32> <marker_addr_BE32> <marker[0]> <marker[1]> <marker[2]> <marker[3]>` | Validate/execute RAM image | UNKNOWN | PCM |
 
 | Command | Request payload (hex) | Reply payload (hex) | Reply bytes | Parsing |
 | --- | --- | --- | --- | --- |

@@ -181,9 +181,9 @@
 | A2/72/01:05 | SFTSPRT_05_1 | `SFTSPRT_05_1` | ABI | `A2 07 72 01 05 01 DE` | `01:05`; r[5] mask `01` | UNKNOWN | UNKNOWN |
 | A2/72/01:05 | SFTSPRT_05_10 | `SFTSPRT_05_10` | ABI | `A2 07 72 01 05 01 DE` | `01:05`; r[5] mask `10` | UNKNOWN | UNKNOWN |
 | A2/72/01:05 | SFTSPRT_05_2 | `SFTSPRT_05_2` | ABI | `A2 07 72 01 05 01 DE` | `01:05`; r[5] mask `02` | UNKNOWN | UNKNOWN |
-| A2/72/01:05 |  | `SFTSPRT_05_20` | ABI | `A2 07 72 01 05 01 DE` | `01:05`; r[5] mask `20` | UNKNOWN | UNKNOWN |
+| A2/72/01:05 | UNKNOWN | `SFTSPRT_05_20` | ABI | `A2 07 72 01 05 01 DE` | `01:05`; r[5] mask `20` | UNKNOWN | UNKNOWN |
 | A2/72/01:05 | SFTSPRT_05_4 | `SFTSPRT_05_4` | ABI | `A2 07 72 01 05 01 DE` | `01:05`; r[5] mask `04` | UNKNOWN | UNKNOWN |
-| A2/72/01:05 |  | `SFTSPRT_05_40` | ABI | `A2 07 72 01 05 01 DE` | `01:05`; r[5] mask `40` | UNKNOWN | UNKNOWN |
+| A2/72/01:05 | UNKNOWN | `SFTSPRT_05_40` | ABI | `A2 07 72 01 05 01 DE` | `01:05`; r[5] mask `40` | UNKNOWN | UNKNOWN |
 | A2/72/01:05 | SFTSPRT_05_8 | `SFTSPRT_05_8` | ABI | `A2 07 72 01 05 01 DE` | `01:05`; r[5] mask `08` | UNKNOWN | UNKNOWN |
 | A2/72/01:09 | Steering Wheel angle sensor Type | `SNS_INF_09_1` | ABI | `A2 07 72 01 09 01 DA` | `01:09`; r[5] mask `01` | UNKNOWN | UNKNOWN |
 | A2/72/01:09 | Wheel Speed sensor Type | `SNS_INF_09_2` | ABI | `A2 07 72 01 09 01 DA` | `01:09`; r[5] mask `02` | UNKNOWN | UNKNOWN |
@@ -260,11 +260,11 @@
 
 | mode/header | Full name | shortname | Layer | Request payload (hex) | Byte layout | Conversion | Unit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| A2/72/00:00 | — | `ECUID1` | ABI | `A2 07 72 00 00 01 E4` | r[5], mask FF | Raw byte; validity-gated | — |
-| A2/72/00:01 | — | `ECUID2` | ABI | `A2 07 72 00 01 01 E3` | r[5], mask FF | Raw byte; validity-gated | — |
-| A2/72/00:02 | — | `ECUID3` | ABI | `A2 07 72 00 02 01 E2` | r[5], mask FF | Raw byte; validity-gated | — |
-| A2/72/00:03 | — | `ECUID4` | ABI | `A2 07 72 00 03 01 E1` | r[5], mask FF | Raw byte; validity-gated | — |
-| A2/72/00:04 | — | `ECUID5` | ABI | `A2 07 72 00 04 01 E0` | r[5], mask FF | Raw byte; validity-gated | — |
+| A2/72/00:00 | UNKNOWN | `ECUID1` | ABI | `A2 07 72 00 00 01 E4` | r[5], mask FF | Raw byte; validity-gated | — |
+| A2/72/00:01 | UNKNOWN | `ECUID2` | ABI | `A2 07 72 00 01 01 E3` | r[5], mask FF | Raw byte; validity-gated | — |
+| A2/72/00:02 | UNKNOWN | `ECUID3` | ABI | `A2 07 72 00 02 01 E2` | r[5], mask FF | Raw byte; validity-gated | — |
+| A2/72/00:03 | UNKNOWN | `ECUID4` | ABI | `A2 07 72 00 03 01 E1` | r[5], mask FF | Raw byte; validity-gated | — |
+| A2/72/00:04 | UNKNOWN | `ECUID5` | ABI | `A2 07 72 00 04 01 E0` | r[5], mask FF | Raw byte; validity-gated | — |
 
 | mode/header | Full name | shortname | Layer | Request payload (hex) |
 | --- | --- | --- | --- | --- |
@@ -319,7 +319,7 @@
 | mode/header | Full name | shortname | Layer | Request payload (hex) | Reply payload (hex) | Conversion |
 | --- | --- | --- | --- | --- | --- | --- |
 | A2/73/01 | ReadDTCs | `COMMS.ReadDTCs -&gt; V.GetFaultCodes` | ABI | `A2 05 73 01 E5` | `02 0C 73 page more hi0 lo0 hi1 lo1 hi2 lo2 cc` | Pages 1..15: three unsigned BE16 raw DTCs; zero fill; more=1 when a fourth entry exists. Fresh stored queue starts at page 1. |
-| A2/73/00 | — | — | ABI | `A2 05 73 00 E6` | `02 07 73 00 hi lo cc` | One unsigned BE16 raw word. |
+| A2/73/00 | UNKNOWN | UNKNOWN | ABI | `A2 05 73 00 E6` | `02 07 73 00 hi lo cc` | One unsigned BE16 raw word. |
 | A2/74/selector | INFO74 | `INFO74` | ABI | `A2 05 74 selector cc` | — | Reply layout UNKNOWN. |
 
 | Command | Request payload (hex) | Reply payload (hex) | Byte layout | Bounds |
